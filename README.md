@@ -2,7 +2,11 @@
 
 Protótipo funcional de um sistema para gerir uma operação de vending machines: pedidos, faturamento, estoque, importações (Invoices), comissões, leads e relatórios em um só lugar.
 
-![Dashboard](docs/imagens/dashboard.png)
+### ▶ [Abrir demonstração](https://viniciusmbr.github.io/sistema-gestao-vending-machines/prototipo/)
+
+Entre com `admin@exemplo.com` e a senha `demo1234`. Melhor no computador, com Chrome ou Edge.
+
+[![Dashboard](docs/imagens/dashboard.png)](https://viniciusmbr.github.io/sistema-gestao-vending-machines/prototipo/)
 
 > **Versão de demonstração.** Empresas, pessoas, contatos, preços e pedidos são fictícios.
 
@@ -27,16 +31,15 @@ A operação era controlada em planilhas. Isso dificultava responder com seguran
 
 ## Como testar
 
-1. Baixe o repositório (**Code → Download ZIP**) e extraia.
-2. Abra `prototipo/index.html` no Chrome ou no Edge. Não é preciso instalar nada.
-3. Entre com um dos acessos de demonstração:
+1. [Abra a demonstração](https://viniciusmbr.github.io/sistema-gestao-vending-machines/prototipo/) no Chrome ou no Edge. Não é preciso instalar nada.
+2. Entre com um dos acessos:
 
 | Perfil | E-mail | Senha |
 |---|---|---|
 | Administrador | `admin@exemplo.com` | `demo1234` |
 | Vendedor interno | `vendedor@exemplo.com` | `demo1234` |
 
-Entre com os dois para comparar o que cada perfil enxerga. Há um roteiro em [prototipo/LEIA-ME.md](prototipo/LEIA-ME.md).
+Entre com os dois para comparar o que cada perfil enxerga. Para usar sem internet, baixe o repositório (**Code → Download ZIP**) e abra `prototipo/index.html`. Há um roteiro em [prototipo/LEIA-ME.md](prototipo/LEIA-ME.md).
 
 ## Meu papel
 
