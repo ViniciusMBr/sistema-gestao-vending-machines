@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Testes – Sistema VDM (protótipo)</title>
+  <style>
+    body { font-family: system-ui, 'Segoe UI', sans-serif; margin: 2rem; color: #1d1d1b; }
+    #resumo { font-size: 1.3rem; font-weight: 700; padding: .6rem 1rem; border-radius: 8px; display: inline-block; }
+    #resumo.ok { background: #e6f4e6; color: #0a7d0a; } #resumo.falha { background: #fde8e8; color: #b42525; }
+    li { margin: .35rem 0; } li.ok { color: #0a7d0a; } li.falha { color: #b42525; }
+    small { color: #52514e; }
+  </style>
+</head>
+<body>
+  <h1>Testes automatizados das regras de negócio</h1>
+  <p>Executa as regras do protótipo em um ambiente separado (não altera os dados de exemplo do sistema).</p>
+  <p id="resumo">Executando…</p>
+  <ul id="lista"></ul>
+  <div id="toasts" hidden></div>
+  <script src="testes/preparar.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/store/constantes.js"></script>
+  <script src="js/store/nucleo.js"></script>
+  <script src="js/store/acesso.js"></script>
+  <script src="js/store/consultas.js"></script>
+  <script src="js/store/estoque.js"></script>
+  <script src="js/store/lotes.js"></script>
+  <script src="js/store/reservas.js"></script>
+  <script src="js/store/invoices.js"></script>
+  <script src="js/store/pedidos.js"></script>
+  <script src="js/store/anexos.js"></script>
+  <script src="js/store/faturamento.js"></script>
+  <script src="js/store/comissoes.js"></script>
+  <script src="js/store/negociacoes.js"></script>
+  <script src="js/store/cadastros.js"></script>
+  <script src="js/dados/seed.js"></script>
+  <script src="js/dados/mapa-br.js"></script>
+  <script src="js/lib/xlsx.js"></script>
+  <script src="js/lib/charts.js"></script>
+  <script src="js/importacao/comum.js"></script>
+  <script src="js/importacao/invoices.js"></script>
+  <script src="js/importacao/vendas.js"></script>
+  <script src="js/importacao/leads.js"></script>
+  <script src="js/views/importacao.js"></script>
+  <script src="js/views/relatorios/graficos.js"></script>
+  <script src="js/views/relatorios/base.js"></script>
+  <script src="js/views/relatorios/vendas.js"></script>
+  <script src="js/views/relatorios/faturamento.js"></script>
+  <script src="js/views/relatorios/estoque.js"></script>
+  <script src="js/views/relatorios/comissoes.js"></script>
+  <script src="js/views/relatorios/comercial.js"></script>
+  <script src="js/views/relatorios/documento.js"></script>
+  <script src="js/views/relatorios/tela.js"></script>
+  <script src="testes/apoio.js"></script>
+  <script src="testes/regras.js"></script>
+  <script src="testes/validacoes.js"></script>
+  <script src="testes/decisoes-0912.js"></script>
+  <script src="testes/decisoes-1012.js"></script>
+  <script src="testes/decisoes-2112.js"></script>
+  <script src="testes/resultado.js"></script>
+</body>
+</html>

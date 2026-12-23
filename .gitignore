@@ -1,0 +1,21 @@
+# Dados reais da empresa NUNCA vao para o repositorio
+*.xlsx
+*.xls
+*.csv
+vdm-prototipo-dados*.json
+
+# Copias de seguranca locais
+docs/backup/
+
+# Configuracoes e segredos
+.env
+.env.*
+!.env.example
+
+# Temporarios
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+.vscode/
+.claude/

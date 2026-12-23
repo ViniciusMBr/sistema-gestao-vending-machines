@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistema de Gestão VDM — Protótipo</title>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="css/app.css">
+  <!-- aplica o tema (claro/escuro) antes de desenhar a tela, para nao piscar -->
+  <script src="js/tema.js"></script>
+</head>
+<body>
+  <div id="app"><p style="padding:2rem">Carregando…</p></div>
+  <div id="toasts" aria-live="polite"></div>
+  <noscript>Este protótipo precisa de JavaScript habilitado.</noscript>
+
+  <!-- Scripts classicos (sem modulos) para funcionar abrindo o arquivo direto, sem servidor -->
+  <script src="js/util.js"></script>
+  <script src="js/store/constantes.js"></script>
+  <script src="js/store/nucleo.js"></script>
+  <script src="js/store/acesso.js"></script>
+  <script src="js/store/consultas.js"></script>
+  <script src="js/store/estoque.js"></script>
+  <script src="js/store/lotes.js"></script>
+  <script src="js/store/reservas.js"></script>
+  <script src="js/store/invoices.js"></script>
+  <script src="js/store/pedidos.js"></script>
+  <script src="js/store/anexos.js"></script>
+  <script src="js/store/faturamento.js"></script>
+  <script src="js/store/comissoes.js"></script>
+  <script src="js/store/negociacoes.js"></script>
+  <script src="js/store/cadastros.js"></script>
+  <script src="js/dados/seed.js"></script>
+  <script src="js/dados/mapa-br.js"></script>
+  <script src="js/lib/arquivos.js"></script>
+  <script src="js/lib/xlsx.js"></script>
+  <script src="js/lib/charts.js"></script>
+  <script src="js/importacao/comum.js"></script>
+  <script src="js/importacao/invoices.js"></script>
+  <script src="js/importacao/vendas.js"></script>
+  <script src="js/importacao/leads.js"></script>
+  <script src="js/views/dashboard.js"></script>
+  <script src="js/views/pedidos/comum.js"></script>
+  <script src="js/views/pedidos/anexos.js"></script>
+  <script src="js/views/pedidos/modais.js"></script>
+  <script src="js/views/pedidos/lista.js"></script>
+  <script src="js/views/pedidos/novo.js"></script>
+  <script src="js/views/pedidos/detalhe.js"></script>
+  <script src="js/views/pedidos/index.js"></script>
+  <script src="js/views/estoque.js"></script>
+  <script src="js/views/invoices.js"></script>
+  <script src="js/views/importacao.js"></script>
+  <script src="js/views/comissoes.js"></script>
+  <script src="js/views/negociacoes.js"></script>
+  <script src="js/views/admin.js"></script>
+  <script src="js/views/relatorios/graficos.js"></script>
+  <script src="js/views/relatorios/base.js"></script>
+  <script src="js/views/relatorios/vendas.js"></script>
+  <script src="js/views/relatorios/faturamento.js"></script>
+  <script src="js/views/relatorios/estoque.js"></script>
+  <script src="js/views/relatorios/comissoes.js"></script>
+  <script src="js/views/relatorios/comercial.js"></script>
+  <script src="js/views/relatorios/documento.js"></script>
+  <script src="js/views/relatorios/tela.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
